@@ -1,6 +1,6 @@
 # Hi there, I'm Joel Lalruatkima 👋
 
-Full-Stack & AI Systems Engineer specializing in high-concurrency cross-platform applications (Flutter), production RAG pipelines (FastAPI, Qdrant, pgvector), polyglot code auditing (AST parsing, SAST), and client-side cryptography.
+Full-Stack & AI Systems Engineer specializing in bounded AI remediation agents (LangGraph, MCP), production RAG pipelines (FastAPI, Qdrant, `pgvector`), polyglot static analysis (SAST/AST), cross-platform apps (Flutter), and client-side cryptography.
 
 [![GitHub](https://img.shields.io/badge/GitHub-joelaah-181717?style=flat-square&logo=github)](https://github.com/joelaah)
 [![Portfolio](https://img.shields.io/badge/Portfolio-joelaah.github.io-blue?style=flat-square)](https://joelaah.github.io/)
@@ -11,68 +11,55 @@ Full-Stack & AI Systems Engineer specializing in high-concurrency cross-platform
 
 ## ⚡ Featured Flagship Projects
 
-### 🕊️ [Grace & Growth – Contemplative Scripture Engine & Gospel Outreach](https://joelaah.github.io/grace-and-growth/)
-**[🌐 Live Web Sanctuary](https://joelaah.github.io/grace-and-growth/)** | **[💻 Source Code](https://github.com/joelaah/grace-and-growth)**
+### 🛡️ [ComplianceShield & PatchGate – Polyglot SAST & Bounded LangGraph Remediation](https://joelaah.github.io/compliance-checker/)
+**[🌐 Live React Showcase](https://joelaah.github.io/compliance-checker/)** | **[📖 Case Study](https://joelaah.github.io/project-compliance-checker.html)** | **[💻 Source Code](https://github.com/joelaah/compliance-checker)**
 
-*Distraction-free, responsive devotional engine and Scripture research system coupling vertical micro-content feeds with deterministic daily curation and Gospel distribution.*
+*Polyglot static security & compliance auditing paired with PatchGate—a cyclic 10-node LangGraph remediation engine converting findings into minimal, sandbox-verified patches behind a mandatory HMAC HITL gate.*
 
-- **Dual Spiritual Theme Architecture**: Unified, eye-soothing *Sacred Scripture* (warm manuscript linen Light Mode) and *Sanctuary Twilight* (reverent indigo Dark Mode) eliminating jarring flash transitions across swipes and tab filtering.
-- **Micro-Feed & 60fps Gesture Physics**: Inshorts-style vertical swipe architecture featuring 3D Matrix parallax transforms, debounced mouse-wheel scrolling, and desktop keyboard shortcuts (Arrow/Space navigation).
-- **Interactive Scripture Research & Outreach**: Integrated study sheet surfacing canonical testament context, original language roots (Hebrew/Greek), and one-tap native cross-platform Gospel sharing (`share_plus`).
-- **Exhaustive Multi-Device Reliability**: 103 automated tests verifying layout invariants and constraints across 6 mobile/desktop viewports (ranging from 280px narrow foldables to 1080p desktop).
-
----
-
-### 🛡️ [ComplianceShield – Polyglot SAST Scanner & LangGraph Audit Engine](https://joelaah.github.io/compliance-checker/)
-**[🌐 Live Demo & Sandbox](https://joelaah.github.io/compliance-checker/)** | **[💻 Source Code](https://github.com/joelaah/compliance-checker)**
-
-*Zero-dependency static application security testing (SAST) engine and agentic RAG remediation pipeline auditing codebases across 14 programming languages with sub-10ms deterministic execution.*
-
-- **Polyglot Static Code Auditing**: Scope-aware AST and regex analysis engine detecting OWASP Top 10 vulnerabilities, CWE classifications (CWE-89 SQLi, CWE-79 XSS, CWE-95 Eval Injection), and secret entropy leaks with 100% test pass rate across 6 regulatory baselines (SOC 2, ISO 27001, HIPAA, GDPR).
-- **LangGraph Corrective RAG Pipeline**: Self-healing code remediation state machine coupling hybrid vector retrieval (Supabase `pgvector` & LanceDB) with automated 1-click unified git diff patch synthesis.
-- **Zero-Egress Client-Side Privacy**: In-browser AST parsing and taint tracking ensuring zero codebase transmission or cloud data leakage.
+- **Polyglot SAST & 8-Node Corrective Policy RAG**: Evaluates 23 security/compliance rules across 14+ languages (`stage1_scanner.py`), 7 regulatory packs (SOC 2, HIPAA, GDPR, COPPA, DPDP, PCI-DSS, CCPA), a 195-nation matrix (`195/195` verified), and hybrid LanceDB + Supabase `pgvector` RRF (`k=60`).
+- **PatchGate 10-Node Cyclic Remediation & Deterministic Wall**: Executes inside isolated git worktrees with cycle breakers, canonical path-jail, test-tampering protection, blast-radius caps (`<= 3` files / `<= 120` LOC), `ast.parse()`, secret denylist, and SAST re-scan.
+- **Isolated Verification, 12 MCP Tools & HITL PR Gate**: Runs `pytest` in a `--network=none` sandbox, routes through a 4-tier LLM fallback cascade, exposes 12 typed MCP tools, and verifies **118/118** offline pytest tests + **1/1** Flutter dashboard test + React/Vite build.
 
 ---
 
 ### ⚡ [PulseFit AI – Fitness Marketplace, Two-Stage RAG & E2EE Chat](https://joelaah.github.io/fitness_app/)
 **[🌐 Live Demo](https://joelaah.github.io/fitness_app/)** | **[📱 Flutter Client Repo](https://github.com/joelaah/fitness_app)** | **[⚡ FastAPI RAG Backend Repo](https://github.com/joelaah/fitness-rag-api)** | **[🛡️ Security & Testing Case Study](https://github.com/joelaah/fitness_app/blob/main/MARKETPLACE_SECURITY_AND_TESTING.md)**
 
-*Enterprise-grade fitness marketplace, real-time AI copilot, and encrypted communication engine backed by 484 automated tests passing 100%.*
+*Two-stage grounded RAG fitness copilot, trainer marketplace, split payments, and E2EE chat verified across **677/677** Flutter/Dart tests, **108/108** RAG unit tests, and **200/203** Python integration tests.*
 
-- **Signal-Protocol E2EE Real-Time Chat**: Client-side X25519 ECDH key agreement, HKDF-SHA256 derivation, and AES-256-GCM authenticated encryption with 96-bit nonces. Zero-knowledge database storage where the server never sees plaintext.
-- **Razorpay Route Split Payments**: Dynamic 10% platform fee deduction with dual-layer idempotency (in-memory lock manager + PostgreSQL 23505 collision handling) guaranteeing zero double-charges on retries.
-- **Two-Stage RAG Intelligence**: Qdrant Cloud HNSW vector search (768-dim embeddings via Google GenAI) paired with Cohere Cross-Encoder (`rerank-v3.5`) reranking and deterministic Python math guardrails that eliminate 100% of arithmetic hallucinations.
-- **High-Concurrency Benchmarking**: Stress-tested under a 500-user Locust swarm achieving 676.2 req/s with 99.96% success rate and 160ms median latency.
+- **Two-Stage Grounded RAG & Pre-Prompt Python Math**: Decouples tonnage, 1RM, BMR/TDEE, and Shannon volume balance into pure Python (`fitness_math.py`) before Qdrant Cloud HNSW (`RETRIEVAL_TOP_K=25`), Cohere `rerank-v3.5` (`RERANK_TOP_N=3`), and `gemini-2.5-flash` synthesis.
+- **Signal-Protocol E2EE Chat & Razorpay Split Payments**: Client-side X25519 ECDH + HKDF-SHA256 + AES-256-GCM encryption alongside dynamic fee calculation and dual-layer idempotency guards backed by Supabase PostgreSQL (11 tables, 39 RLS policies).
+- **Concurrency Benchmark (Local Mock)**: Locust swarm test against `mock_supabase_server.py` recorded 676.17 req/s across 20,002 requests (`310ms` p95, `0.04%` failures).
 
 ---
 
 ### 🔍 [JOB SeArCh – Autonomous Semantic Job Hunter & Matcher](https://joelaah.github.io/Job-Searcher/)
 **[🌐 Live Web Application](https://joelaah.github.io/Job-Searcher/)** | **[💻 Source Code](https://github.com/joelaah/Job-Searcher)**
 
-*Intelligent, privacy-first career discovery and automated application system projecting candidate resumes and live postings into a 768-dimensional latent vector space.*
+*Privacy-first career discovery engine projecting candidate resumes and live postings into a 768-dimensional `pgvector` latent space, verified across **36/36** Flutter tests and **28/28** backend server tests.*
 
-- **Semantic Matching Engine**: Supabase `pgvector` HNSW indexing with FastEmbed 768-dim embeddings, Groq LLM inference, and reinforcement learning match scoring.
-- **Zero-Knowledge RAM Vault**: Privacy-isolated, in-memory credential storage protecting applicant PII during automated ATS form filling (Ashby, Greenhouse, Lever).
-- **Reactive UI**: Marine Glassmorphism Bento Grid built with Flutter Web and reactive BLoC state management.
+- **Semantic Matching & Dual-Stage AI**: Supabase `pgvector` HNSW cosine indexing (`match_jobs_for_user`), `fastembed` / Gemini embeddings, Groq / Gemini outreach pitch generation, and swipe-signal weighting.
+- **SSRF-Protected ATS Scraping & RAM Vault**: Scrapling + Playwright adapters for Ashby, Greenhouse, and Lever with `is_safe_url` checks, SlowAPI rate limits, and a client-side in-memory `LocalCredential` vault.
 
 ---
 
-## 📂 Other Production & Systems Work
+### 📖 [Grace & Growth – Offline-First Scripture Companion & Daily Curation](https://joelaah.github.io/grace-and-growth/)
+**[🌐 Live Web App](https://joelaah.github.io/grace-and-growth/)** | **[💻 Source Code](https://github.com/joelaah/grace-and-growth)**
 
-- **💰 [Finance Tracker](https://github.com/joelaah/finance_tracker)**: Offline-first expense tracker with interactive data visualization and budget analytics.
-- **🎥 Video Streaming App**: Cross-platform Flutter platform with Vimeo video streaming, Stripe checkout, and Firebase backend.
-- **📰 [FlutterNews](https://github.com/joelaah/flutternews)**: Swipeable, responsive news reader with dynamic topic categorization.
+*Zero-onboarding Flutter scripture reader and daily verse companion verified by **342/342** automated Flutter tests with 0 analyzer issues.*
+
+- **Deterministic Daily Curation & Mood Discovery**: Anchored on `HomeStageScreen` and `StagePalette` light/dark theming, combining Knuth PRNG daily rotation (`DailySelectionEngine`), mood matching (`MoodMatchingEngine`), and `MysteryBoxEngine`.
+- **Offline Chapter Reader, TTS & Optional Sync**: Caches full chapters from `bible.helloao.org`, integrates cross-platform TTS playback, runs an offline corpus tagging pipeline (`scripts/tag_whole_bible.py`), and supports optional Supabase cloud sync.
 
 ---
 
 ## 🛠️ Technical Arsenal
 
-- **Languages:** Python 3.12 (typing, AST, asyncio, ctypes), Dart, SQL (PostgreSQL), JavaScript/TypeScript
-- **Code Quality & Testing:** Pytest, Flutter Widget & Golden Tests, Static Code Analysis (SAST), AST Parsing, OWASP Top 10, CWE Auditing
-- **AI, RAG & Vectors:** Qdrant Cloud HNSW, Supabase `pgvector`, Google Gemini, Cohere Rerank, FastEmbed, LangGraph
-- **Backend & Cloud:** FastAPI, Supabase (PostgreSQL, Triggers, RLS), Docker, RESTful APIs, SlowAPI Rate Limiting
-- **Frontend & Mobile:** Flutter (Web, iOS, Android), BLoC Pattern, Provider, CanvasKit, Responsive Viewport Adaptation
-- **Security & Cryptography:** Signal Protocol (X25519 ECDH + AES-256-GCM), HMAC-SHA256, Zero-Knowledge Storage
+- **Languages:** Python 3.11/3.12 (AST, asyncio), Dart (Flutter), TypeScript / JavaScript (ES6+), SQL (PostgreSQL)
+- **AI, RAG & Agents:** LangGraph (cyclic `StateGraph` + SQLite checkpointer), Model Context Protocol (MCP), Qdrant Cloud HNSW, Supabase `pgvector`, LanceDB, Cohere Rerank, FastEmbed, Gemini, Groq
+- **Backend & Cloud:** FastAPI, Pydantic v2, Uvicorn, Supabase (RLS, Triggers, RPC), Docker (`--network=none` sandboxing), GitHub Actions
+- **Frontend & Mobile:** Flutter (Web WASM & Mobile, BLoC, Provider), React 19, Vite, Tailwind CSS
+- **Security & Testing:** Pytest, Flutter Test, Stage 1 Regex/AST SAST, HMAC-SHA256 HITL Gating, X25519 + AES-256-GCM, Anti-SSRF Validation
 
 ---
 
@@ -83,4 +70,4 @@ Full-Stack & AI Systems Engineer specializing in high-concurrency cross-platform
 
 ---
 
-*Open to Full-Stack Engineering roles, AI Systems Engineering, and AI Code Evaluation opportunities.*
+*Open to remote Backend, Full-Stack, and AI Systems Engineering roles.*
