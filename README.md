@@ -1,6 +1,6 @@
 # Hi there, I'm Joel Lalruatkima 👋
 
-Full-Stack & AI Systems Engineer specializing in bounded AI remediation agents (LangGraph, MCP), production RAG pipelines (FastAPI, Qdrant, `pgvector`), polyglot static analysis (SAST/AST), cross-platform apps (Flutter), and client-side cryptography.
+Full-Stack & AI Systems Engineer specializing in bounded AI remediation agents (LangGraph, MCP), production RAG pipelines (FastAPI, Qdrant, `pgvector`), polyglot static analysis (SAST/AST), deterministic LLM evaluation harnesses, cross-platform apps (Flutter), and client-side cryptography.
 
 [![GitHub](https://img.shields.io/badge/GitHub-joelaah-181717?style=flat-square&logo=github)](https://github.com/joelaah)
 [![Portfolio](https://img.shields.io/badge/Portfolio-joelaah.github.io-blue?style=flat-square)](https://joelaah.github.io/)
@@ -10,6 +10,17 @@ Full-Stack & AI Systems Engineer specializing in bounded AI remediation agents (
 ---
 
 ## ⚡ Featured Flagship Projects
+
+### 🧪 [PatchBench – Deterministic SWE-bench-Style LLM Evaluation Harness](https://github.com/joelaah/patchbench)
+**[📊 Live Benchmark Results](https://github.com/joelaah/patchbench#live-benchmark-results-200-attempts-25-tasks)** | **[💻 Source Code](https://github.com/joelaah/patchbench)**
+
+*Zero-LLM-judge Python evaluation harness decoupling async multi-provider patch generation from isolated `git apply`, diff-aware AST anti-cheat guards, and `pytest --junitxml` oracle grading across **25/25** verified tasks and **53/53** passing CI tests.*
+
+- **5-Layer Decoupled Architecture & Two-Layer Oracle**: Combines 3 reproducible pure-stdlib Git repos (`mini_sec_api`, `mini_data_engine`, `mini_async_worker`), async Gemini/Groq/OpenRouter runners with RPM/TPM pacing and SHA-256 idempotency, `GitWorktreeSandbox` + hardened `--network none` `DockerSandbox`, and offline re-grading via immutable `predictions.jsonl` artifacts.
+- **Diff-Aware AST Anti-Cheat & Zero-Leakage Scaffolds**: Blocks test-file tampering, syntax errors, and newly added `except: pass`, `sys.exit`, `pytest.skip`, or `eval`/`exec`; supports `zero_shot`, `exec_feedback` (public `PASS_TO_PASS` only), and v1.1 `search_replace` scaffolds synthesizing strict unified diffs.
+- **Live Free-Tier Findings (200 Attempts) & Exact Stats**: Pure-stdlib Codex unbiased `pass@k`, seeded bootstrap 95% CI, and exact two-sided McNemar's test revealed unified-diff hunk-count errors drove most failures (`qwen/qwen3.8-27b`: `0%` strict vs. **`60.0%`** `--recount`; `gemini-3.5-flash-lite` `pass@3`: `8.0%` → **`72.0%`**; `4.0×` feedback compute yielded no significant lift, `p=0.7905`).
+
+---
 
 ### 🛡️ [ComplianceShield & PatchGate – Polyglot SAST & Bounded LangGraph Remediation](https://joelaah.github.io/compliance-checker/)
 **[🌐 Live React Showcase](https://joelaah.github.io/compliance-checker/)** | **[📖 Case Study](https://joelaah.github.io/project-compliance-checker.html)** | **[💻 Source Code](https://github.com/joelaah/compliance-checker)**
@@ -56,10 +67,10 @@ Full-Stack & AI Systems Engineer specializing in bounded AI remediation agents (
 ## 🛠️ Technical Arsenal
 
 - **Languages:** Python 3.11/3.12 (AST, asyncio), Dart (Flutter), TypeScript / JavaScript (ES6+), SQL (PostgreSQL)
-- **AI, RAG & Agents:** LangGraph (cyclic `StateGraph` + SQLite checkpointer), Model Context Protocol (MCP), Qdrant Cloud HNSW, Supabase `pgvector`, LanceDB, Cohere Rerank, FastEmbed, Gemini, Groq
+- **AI, RAG & Agents:** LangGraph (cyclic `StateGraph` + SQLite checkpointer), Model Context Protocol (MCP), Qdrant Cloud HNSW, Supabase `pgvector`, LanceDB, Cohere Rerank, FastEmbed, Gemini, Groq, OpenRouter
 - **Backend & Cloud:** FastAPI, Pydantic v2, Uvicorn, Supabase (RLS, Triggers, RPC), Docker (`--network=none` sandboxing), GitHub Actions
 - **Frontend & Mobile:** Flutter (Web WASM & Mobile, BLoC, Provider), React 19, Vite, Tailwind CSS
-- **Security & Testing:** Pytest, Flutter Test, Stage 1 Regex/AST SAST, HMAC-SHA256 HITL Gating, X25519 + AES-256-GCM, Anti-SSRF Validation
+- **Security & Testing:** Pytest (`--junitxml`, `pass@k`/McNemar), Flutter Test, Stage 1 Regex/AST SAST, HMAC-SHA256 HITL Gating, X25519 + AES-256-GCM, Anti-SSRF Validation
 
 ---
 
