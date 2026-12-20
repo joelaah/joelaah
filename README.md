@@ -36,7 +36,7 @@ Full-Stack & AI Systems Engineer specializing in bounded AI remediation agents (
 ### ⚡ [PulseFit AI – Fitness Marketplace, Two-Stage RAG & E2EE Chat](https://joelaah.github.io/fitness_app/)
 **[🌐 Live Demo](https://joelaah.github.io/fitness_app/)** | **[📱 Flutter Client Repo](https://github.com/joelaah/fitness_app)** | **[⚡ FastAPI RAG Backend Repo](https://github.com/joelaah/fitness-rag-api)** | **[🛡️ Security & Testing Case Study](https://github.com/joelaah/fitness_app/blob/main/MARKETPLACE_SECURITY_AND_TESTING.md)**
 
-*Two-stage grounded RAG fitness copilot, trainer marketplace, split payments, and E2EE chat verified across **677/677** Flutter/Dart tests, **108/108** RAG unit tests, and **200/203** Python integration tests.*
+*Two-stage grounded RAG fitness copilot, trainer marketplace, split payments, and E2EE chat verified across **677/677** Flutter/Dart tests, **108/108** RAG unit tests, and **200/200** Python CI tests.*
 
 - **Two-Stage Grounded RAG & Pre-Prompt Python Math**: Decouples tonnage, 1RM, BMR/TDEE, and Shannon volume balance into pure Python (`fitness_math.py`) before Qdrant Cloud HNSW (`RETRIEVAL_TOP_K=25`), Cohere `rerank-v3.5` (`RERANK_TOP_N=3`), and `gemini-2.5-flash` synthesis.
 - **Signal-Protocol E2EE Chat & Razorpay Split Payments**: Client-side X25519 ECDH + HKDF-SHA256 + AES-256-GCM encryption alongside dynamic fee calculation and dual-layer idempotency guards backed by Supabase PostgreSQL (11 tables, 39 RLS policies).
