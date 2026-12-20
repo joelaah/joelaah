@@ -77,7 +77,6 @@ Full-Stack & AI Systems Engineer specializing in bounded AI remediation agents (
 ## 📜 Certifications & Foundations
 
 - **Application Developer – Web & Mobile (NSQF Level 5, Grade A)** | IT-ITeS SSC NASSCOM & NCVET (Govt. of India)
-- **CS50 AI: Introduction to Artificial Intelligence with Python** | Harvard University / edX
 
 ---
 
