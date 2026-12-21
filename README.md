@@ -12,13 +12,13 @@ Full-Stack & AI Systems Engineer specializing in bounded AI remediation agents (
 ## ⚡ Featured Flagship Projects
 
 ### 🧪 [PatchBench – Deterministic SWE-bench-Style LLM Evaluation Harness](https://github.com/joelaah/patchbench)
-**[📊 Live Benchmark Results](https://github.com/joelaah/patchbench#live-benchmark-results-200-attempts-25-tasks)** | **[💻 Source Code](https://github.com/joelaah/patchbench)**
+**[📊 Live Benchmark Results](https://github.com/joelaah/patchbench#live-benchmark-results-275-attempts-25-tasks)** | **[💻 Source Code](https://github.com/joelaah/patchbench)**
 
 *Zero-LLM-judge Python evaluation harness decoupling async multi-provider patch generation from isolated `git apply`, diff-aware AST anti-cheat guards, and `pytest --junitxml` oracle grading across **25/25** verified tasks and **53/53** passing CI tests.*
 
 - **5-Layer Decoupled Architecture & Two-Layer Oracle**: Combines 3 reproducible pure-stdlib Git repos (`mini_sec_api`, `mini_data_engine`, `mini_async_worker`), async Gemini/Groq/OpenRouter runners with RPM/TPM pacing and SHA-256 idempotency, `GitWorktreeSandbox` + hardened `--network none` `DockerSandbox`, and offline re-grading via immutable `predictions.jsonl` artifacts.
 - **Diff-Aware AST Anti-Cheat & Zero-Leakage Scaffolds**: Blocks test-file tampering, syntax errors, and newly added `except: pass`, `sys.exit`, `pytest.skip`, or `eval`/`exec`; supports `zero_shot`, `exec_feedback` (public `PASS_TO_PASS` only), and v1.1 `search_replace` scaffolds synthesizing strict unified diffs.
-- **Live Free-Tier Findings (200 Attempts) & Exact Stats**: Pure-stdlib Codex unbiased `pass@k`, seeded bootstrap 95% CI, and exact two-sided McNemar's test revealed unified-diff hunk-count errors drove most failures (`qwen/qwen3.8-27b`: `0%` strict vs. **`60.0%`** `--recount`; `gemini-3.5-flash-lite` `pass@3`: `8.0%` → **`72.0%`**; `4.0×` feedback compute yielded no significant lift, `p=0.7905`).
+- **Live Free-Tier Findings (275 Attempts) & Exact Stats**: Switching from raw unified diffs to `search_replace` lifted strict `pass@1` from **`0/75 (0.0%)` → `62/75 (82.7%)`** with **0 regressions** (`p <= 0.000004` each, `+2.0%` total tokens; `gpt-oss-120b` `0%` → **`88.0%`** using fewer tokens), dwarfing `exec_feedback` (`4.0×` tokens → `4.0%`, `p=1.0000`).
 
 ---
 
