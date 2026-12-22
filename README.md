@@ -12,7 +12,5 @@ Python backend engineer focused on deterministic AI evaluation harnesses, static
 - **Merged:** [AutomatosAI/automatos-ai#1901](https://github.com/AutomatosAI/automatos-ai/pull/1901) — Re-raise `HTTPException` in credential endpoints.
 - **Open (approved by maintainer):** [ImranR98/Obtainium#3647](https://github.com/ImranR98/Obtainium/pull/3647) — Allow background update checks on working VPN-only networks.
 - **Open:** [supabase/evals#620](https://github.com/supabase/evals/pull/620) — Map Claude Code `Agent` tool calls to `agent_task`.
-- **Open (draft):** [pola-rs/polars#31729](https://github.com/pola-rs/polars/pull/31729) — Avoid divide-by-zero panic in `DatetimeChunked::round` fast path.
-- **Open (draft):** [clap-rs/clap#6599](https://github.com/clap-rs/clap/pull/6599) — Preserve derive spans with `quote_spanned!`.
 
 Credential: Application Developer – Web & Mobile (NSQF Level 5, Grade A), NASSCOM & NCVET · Portfolio: [joelaah.github.io](https://joelaah.github.io/) · [joelapachuau64@gmail.com](mailto:joelapachuau64@gmail.com)
